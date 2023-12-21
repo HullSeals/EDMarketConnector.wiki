@@ -19,4 +19,4 @@ The `plugins` folder has a few default locations. In 95+% of cases, the followin
 - Linux: `$XDG_DATA_HOME/EDMarketConnector/plugins`, or `~/.local/share/EDMarketConnector/plugins` if `$XDG_DATA_HOME` is unset.
 
 # Developing Plugins
-Want to develop your own plugins? Check out [Plugin Development](Plugin-Development.md)
+Want to develop your own plugins? Check out [Plugin Development](Plugin-Development)
