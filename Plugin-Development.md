@@ -2,7 +2,7 @@
 Plugins allow you to customise and extend the behavior of EDMarketConnector.
 
 ## Installing a Plugin
-See [Installing Plugins](Installing-Plugins) on the wiki for instructions.
+See Installing-Plugins on the wiki for instructions.
 
 ## Writing a Plugin
 :warning: Make sure you're developing with the current supported Python version!
