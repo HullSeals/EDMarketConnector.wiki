@@ -12,8 +12,6 @@ To install a downloaded plugin:
 A proper plugin install should look something like this:
 ![image](https://github.com/HullSeals/EDMarketConnector/assets/26337384/45f285b7-4f41-4f56-b6be-f3a817c5f3b1)
 
-
-
 # Default Plugin Locations
 The `plugins` folder has a few default locations. In 95+% of cases, the following defaults will be used:
 - Windows: `%LOCALAPPDATA%\EDMarketConnector\plugins` (usually `C:\Users\you\AppData\Local\EDMarketConnector\plugins`).
