@@ -1,1 +1,19 @@
-Lorem Ipsum
+Plugins allow you to customise and extend the behavior of EDMarketConnector.
+
+# Installing Plugins
+
+To install a downloaded plugin:
+- Navigate to the Plugins tab on 'File' > 'Settings', then press the “Open” button. This shows the plugins folder where this app looks for plugins.
+- Extract the downloaded plugin archive and move the plugin to the `plugins` folder. 
+- Restart EDMC. The new plugin should be enabled and ready to go!
+
+:warning: For a plugin to be installed properly, the first level of the folder should have a `load.py` file inside! If you have to go down two file levels, you installed it wrong!
+
+# Default Plugin Locations
+The `plugins` folder has a few default locations. In 95+% of cases, the following defaults will be used:
+- Windows: `%LOCALAPPDATA%\EDMarketConnector\plugins` (usually `C:\Users\you\AppData\Local\EDMarketConnector\plugins`).
+- Mac: `~/Library/Application Support/EDMarketConnector/plugins` (in Finder hold ⌥ and choose Go &rarr; Library to open your `~/Library` folder).
+- Linux: `$XDG_DATA_HOME/EDMarketConnector/plugins`, or `~/.local/share/EDMarketConnector/plugins` if `$XDG_DATA_HOME` is unset.
+
+# Developing Plugins
+Want to develop your own plugins? Check out [Plugin Development](Plugin-Development.md)
