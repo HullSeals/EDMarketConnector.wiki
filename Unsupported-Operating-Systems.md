@@ -6,7 +6,7 @@ Windows 8.1 entered End-Of-Life on January 10th, 2023. As such, we do not provid
 
 Windows 7 and earlier will not launch EDMC, as the required Python versions do not work on that platform. 
 
-Our installer now actively disallows installation on Windows 7. While the installer may function on Windows 8 or 8.1, we do not test for functionality on this platform.
+Our installer now actively disallows installation on Windows 7, 8, and 8.1. We do not test for functionality on this platform.
 
 Versions of this application prior to 5.0.0 will work poorly, at best, against Elite Dangerous Odyssey. We provide no support for them under that version, and that includes the older 'Horizons' version once it has been updated to the newer Odyssey code later in 2021.
 
