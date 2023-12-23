@@ -15,7 +15,7 @@ Efforts to run an older version of EDMC on an outdated operating system will not
 If you attempt to install workaround DLLs, spoof install requirements or journal entries, or in some other way alter EDMC, note that we do not endorse or support these actions and hold no liabilty for any issues that arise, including but not limited to malware infections, corrupted windows files, poor performance, bugs, or degraded operational conditions. 
 
 # You really should upgrade your OS. 
-We appreciate that some people are using hardware that is problematic to use Windows 8.1, Windows 10 or Windows 11 on, and may not have the necessary financial means to obtain newer hardware.
+We appreciate that some people are using hardware that is problematic to use Windows 10 or Windows 11 on, and may not have the necessary financial means to obtain newer hardware.
 
 We also understand (and share!) many concerns regarding Windows 10 and 11's privacy options and settings. However, we cannot in good conscience endorse using outdated and vulnerable software.
 
