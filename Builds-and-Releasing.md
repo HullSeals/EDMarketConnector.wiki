@@ -90,8 +90,8 @@ that.
     1. `appname`: The short appname, e.g. 'EDMarketConnector'
     2. `applongname`: The long appname, e.g. 'E:D Market Connector'
     3. `appcmdname`: The CLI appname, e.g. 'EDMC'
-    4. `_static_appversion`: The current version, e.g. `4.0.2`.  **You MUST
-     make this something like `4.0.2+<myversion>` to differentiate it from
+    4. `_static_appversion`: The current version, e.g. `5.9.5`.  **You MUST
+     make this something like `5.9.5+<myversion>` to differentiate it from
      upstream.**  Whatever is in this field is what will be reported if
      sending messages to EDDN, or any of the third-party website APIs.
      This is utilising the 'build metadata' part of a Semantic version.
@@ -146,17 +146,17 @@ Before you create a new install each time you should:
 
 # Preparing to Package
 
-We'll use an old version string, `4.0.2`, as an example throughout the
+We'll use an old version string, `5.9.5`, as an example throughout the
 following.
 
 1. You should by this time know what changes are going into the release, and
 which branch (stable or beta) you'll be ultimately updating.
 2. So as to make backing out any mistakes easier create a new branch for this
-release, using a name like `release-4.0.2`.  Do not use the tag
-`Release/4.0.2` form, that could cause confusion.
+release, using a name like `release-5.9.5`.  Do not use the tag
+`Release/5.9.5` form, that could cause confusion.
     1. `git checkout stable` # Or whichever other branch is appropriate.
     1. `git pull origin` # Ensures local branch is up to date.
-    1. `git checkout -b release-4.0.2`
+    1. `git checkout -b release-5.9.5`
 3. Get all the relevant code changes into this branch.  This might mean
 merging from another branch, such as an issue-specific one, or possibly
 cherry-picking commits.  See [Contributing Guidelines](https://github.com/EDCD/EDMarketConnector/blob/main/Contributing.md)
@@ -172,7 +172,7 @@ a `stable` release, as well as any social media posts you make.
     update this first.
     1. To be sure you include all the changes look at the git log since the
     prior appropriate (pre-)release.
-    1. As you're working in a version-specific branch, `release-4.0.2`, you
+    1. As you're working in a version-specific branch, `release-5.9.5`, you
     can safely commit these changes and push to GitHub.
      **Do not merge the branch with `releases` until the GitHub release is in place.**
 
@@ -229,7 +229,7 @@ to be included in the install.  If they're not picked up by current rules in
 `DATA_FILES` array.
 
 You should now have one new/updated folder `dist.win32` and a new file
-(version string dependent): `EDMarketConnector_win_4.0.2.exe`.
+(version string dependent): `EDMarketConnector_installer_5.9.5.exe`.
 
 :info: Note: If you only want to build the application, and not the installer, replace `installer.py` with `build.py`. This also works if you do not have Inno Setup configured.
 
@@ -237,7 +237,7 @@ Check that the `EDMarketConnector.exe` in the `dist.win32` folder does run
 without errors.
 
 Finally, uninstall your current version of ED Market Connector and re-install
-using the newly generated `EDMarketConnector_installer_4.0.2.exe` file.  Check the
+using the newly generated `EDMarketConnector_installer_5.9.5.exe` file.  Check the
 resulting installation does work (the installer will run the program for you).
 
 # Distribution
@@ -247,7 +247,7 @@ installer file prior to making the release live. For information on the automati
 
 1. Add a git tag for the release, which you'll refer to when actually creating
     the release:
-        1. This should be named `Release/A.B.C`, e.g. `Release/4.0.2.` as per
+        1. This should be named `Release/A.B.C`, e.g. `Release/5.9.5.` as per
         the version string.
 
     **Do NOT add this tag until you're sure you're ready.  Pushing a tag to 
@@ -258,12 +258,12 @@ installer file prior to making the release live. For information on the automati
 2. Now push the release-specific branch to GitHub.
     1. Check which of your remotes is for github with `git remotes -v`. It
     should really be `origin` and the following assumes that.
-    1. `git push --set-upstream --tags origin release-4.0.2`
+    1. `git push --set-upstream --tags origin release-5.9.5`
 
 3. Merge the release-specific branch into the appropriate `stable` or `beta`
 branch.  You can either do this locally and push the changes, or do it on
 GitHub.  You'll want to reference `stable` or `beta` in the next step, *not
-the release-4.0.2 branch, as it's temporary.*
+the release-5.9.5 branch, as it's temporary.*
 
 4. **You should no longer need to manually create a release, due to 
     auto-building of any release tag, but you'll probably still need to edit
