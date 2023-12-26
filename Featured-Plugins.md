@@ -12,7 +12,7 @@ Bug reports opened on misbehaving plugins will be closed unless they are about t
 
 | Plugin | Author | About | Tested With EDMC |
 |---|---|---|---|
-|[EDMC_SpanshRouter](https://github.com/masdaster/EDMC_SpanshRouter)|masdaster|Updated fork of norohind's excellent Spansh Router|5.9.5|
+|[EDMC_SpanshRouter](https://github.com/masdaster/EDMC_SpanshRouter)|masdaster|Updated fork of the excellent Spansh Router|5.10.0|
 |[EDMC-Canonn](https://github.com/canonn-science/EDMC-Canonn)| canonn-science | EDMC plugin to automatically collect accurate science data from the galaxy and coordinate missions. | 5.9.5 |
 | [Hutton Helper](https://hot.forthemug.com/download) | Hutton Orbital Radio | For commanders and truckers that use the Hutton Helper website. | 5.9.5 |
 | [FCMS](https://absolver.cloud/index.php/s/rq8ooWme8gTMB5a/download) | Absolver | Official Plugin for interfacing with FleetCarrier.space | 5.9.5 | 
