@@ -1,11 +1,12 @@
 # Introduction to Builds
-Builds can, **and must in normal operation** be run automatically from GitHub 
+
+Builds can, **and must in normal operation** be run automatically from GitHub
 Actions. For more information on that process
-see [Automatic Builds](#Automatic-Builds). This allows us to state that the files we distribute never touched anything 
-but GitHub servers before a user downloaded them, which means no 
+see [Automatic Builds](#automatic-builds). This allows us to state that the files we distribute never touched anything
+but GitHub servers before a user downloaded them, which means no
 possibility of malware on a developer's machine infecting the resulting files.
 
-Obviously you might still need to run a manual build on your own hardware 
+Obviously you might still need to run a manual build on your own hardware
 in order to test changes and/or diagnose build issues.  As such
 this document aims to enable anyone to quickly get up to speed on how to:
 
@@ -14,7 +15,6 @@ this document aims to enable anyone to quickly get up to speed on how to:
 1. Handle the files generated so the application automatically detects new
  available versions and asks the user to upgrade.
 
- 
 Note that for Windows only a 32-bit application is supported at this time.
 This is principally due to the Windows Registry handling in
 `config/windows.py`.
@@ -37,7 +37,7 @@ You will need several pieces of software installed, or the files from their
  so will be picked up with the `pip install` below.  Latest tested as per
  `requirements-dev.txt`.
 
- 1. You'll now need to 'pip install' several python modules.
+1. You'll now need to 'pip install' several python modules.
     1. Ensure you have `pip` installed. If needs be see
      [Installing pip](https://pip.pypa.io/en/stable/installing/)
     1. The easiest way is to utilise the `requirements-dev.txt` file:
@@ -84,7 +84,7 @@ that.
 1. Company is set in  `build.py`. Search for `company_name`.  This
  is what appears in the EXE properties, and is also used as the location of
  WinSparkle registry entries on Windows.
- 1. Application names, version and URL of the file with latest release
+1. Application names, version and URL of the file with latest release
  information. These are all in the `config/__init__.py` file.  See the
  `from config import ...` lines in `build.py`:
     1. `appname`: The short appname, e.g. 'EDMarketConnector'
@@ -162,9 +162,9 @@ merging from another branch, such as an issue-specific one, or possibly
 cherry-picking commits.  See [Contributing Guidelines](https://github.com/EDCD/EDMarketConnector/blob/main/Contributing.md)
 for how such branches should be named.
 4. You should have already decided on the new
-[Version String](#Version-Strings), as it's specified in `config/__init__.py`.
+[Version String](#version-strings), as it's specified in `config/__init__.py`.
 You'll need to redo the `.exe` build if you forgot. **Remember to do a fresh
-git commit for this change.** If you do not commit the changes, the build will be labled "Dirty". 
+git commit for this change.** If you do not commit the changes, the build will be labled "Dirty".
 5. Prepare a changelog text for the release.  You'll need this both for the
 GitHub release and the contents of the `edmarketconnector.xml` file if making
 a `stable` release, as well as any social media posts you make.
@@ -179,7 +179,7 @@ a `stable` release, as well as any social media posts you make.
 If you're wondering, you needed to get the changelog prepared before building
 the application and installers because ChangeLog.md is bundled with the install.
 
-# Adding killswitches 
+# Adding killswitches
 
 If anything in this new release addresses a bug that causes, e.g. bad data
 to be sent over EDDN, then you should add an appropriate entry to the
@@ -242,7 +242,7 @@ resulting installation does work (the installer will run the program for you).
 
 # Distribution
 
-Whether you built it manually or automatically you **MUST** test the `.exe` 
+Whether you built it manually or automatically you **MUST** test the `.exe`
 installer file prior to making the release live. For information on the automatic build process, see [Automatic Builds](#automatic-builds)
 
 1. Add a git tag for the release, which you'll refer to when actually creating
@@ -250,7 +250,7 @@ installer file prior to making the release live. For information on the automati
         1. This should be named `Release/A.B.C`, e.g. `Release/5.9.5.` as per
         the version string.
 
-    **Do NOT add this tag until you're sure you're ready.  Pushing a tag to 
+    **Do NOT add this tag until you're sure you're ready.  Pushing a tag to
     GitHub that matches the pattern `Release/*` (double-check this in
     [the GitHub Windows Build Action file](https://github.com/EDCD/EDMarketConnector/blob/main/.github/workflows/windows-build.yml))
     will cause an auto-build and creation of a draft release.**
@@ -265,12 +265,12 @@ branch.  You can either do this locally and push the changes, or do it on
 GitHub.  You'll want to reference `stable` or `beta` in the next step, *not
 the release-5.9.5 branch, as it's temporary.*
 
-4. **You should no longer need to manually create a release, due to 
+4. **You should no longer need to manually create a release, due to
     auto-building of any release tag, but you'll probably still need to edit
     in the ChangeLog, so...**
 
     On the [Releases](https://github.com/EDCD/EDMarketConnector/releases) page, look for the "draft" release matching your version tag.
-    1. Edit the tag to reference the correct commit (if required) as well as the right title. 
+    1. Edit the tag to reference the correct commit (if required) as well as the right title.
     1. Edit the Changelog to the text you prepared earlier.
     1. **If you are making a `beta` or otherwise pre-release you MUST tick the
     `[ ] This is a pre-release` box.**  Not doing so will cause this release
@@ -281,8 +281,9 @@ the release-5.9.5 branch, as it's temporary.*
 Once the release is created, then **only if making a `stable` release**
 update `edmarketconnector.xml` **in the `releases` branch only** to add this
 changelog text to the correct section(s):
+
 1. `git checkout releases`
-2. `git merge stable` - You should have merged the new release branch 
+2. `git merge stable` - You should have merged the new release branch
    into `stable` above.
 3. Use the following to generate HTML from the MarkDown (`pip
   install grip` first if you need to):
@@ -297,7 +298,7 @@ changelog text to the correct section(s):
   section.
     1. The `url` needs to match what GitHub created in the Release for the
         `.exe` file. Check it!
-    
+
     If, for instance, you fail to *update* this URL then upon running the 'new'
         installer it will silently fail, because you made people try to install
         the old version over the old version.
@@ -318,19 +319,21 @@ changelog text to the correct section(s):
 to reflect anything now fixed in latest release.**
 
 ## Automatic Builds
+
 Instead of building manually, you can build the EDMarketConnector installer using GitHub actions. This is the preferred method for official, non-internal-testing releases.
 
 ### Initating a Workflow Run
+
 Once you are sure you have a branch all ready for release as a new version you
-should be adding a `Release/<semantic version>` tag at that HEAD.  Pushing 
-such a tag to GitHub will cause the [GitHub Windows Build Action](https://github.com/EDCD/EDMarketConnector/blob/main/.github/workflows/windows-build.yml) to execute. 
+should be adding a `Release/<semantic version>` tag at that HEAD.  Pushing
+such a tag to GitHub will cause the [GitHub Windows Build Action](https://github.com/EDCD/EDMarketConnector/blob/main/.github/workflows/windows-build.yml) to execute.
 
 This will build an installer and create a draft release, with the pre-release box
-pre-ticked. This ensures you don't accidentally create a new non-pre 
+pre-ticked. This ensures you don't accidentally create a new non-pre
 release which will always become the target of the `latest` shortcut on GitHub.
 
-You can monitor such an auto-build from the Actions tab on GitHub.  If it 
-completes successfully then check the Releases tab on GitHub for the draft 
+You can monitor such an auto-build from the Actions tab on GitHub.  If it
+completes successfully then check the Releases tab on GitHub for the draft
 that was created.
 
 See [Distribution](#distribution) for details on
@@ -368,11 +371,12 @@ Within the `Built Files` zip file is the installer exe.
 **Please ensure you test the built exe before creating a release.**
 
 ## Manually Built Installers
+
  We **STRONGLY** encourage you use the automated build feature. However, if you want to distribute your own build, here are the steps:
 
  1. Swap out the installer `.exe` for the one that you built.
       2. Create a matching `hashes.sum` file for your `.exe` file:
-   
+
         sha256sum EDMarketConnector_Installer_*.exe > ./hashes.sum
 
     and replace the one in the draft release with this.
@@ -384,7 +388,7 @@ Within the `Built Files` zip file is the installer exe.
 
 If you are making a pre-release then:
 
-1. **DO NOT** Edit `edmarketconnector.xml` at all.  No, not even if you 
+1. **DO NOT** Edit `edmarketconnector.xml` at all.  No, not even if you
   think you won't accidentally merge it into `releases`. Just don't change it
    at all.
 1. **DO NOT** merge into `releases`.
@@ -408,4 +412,3 @@ When changing the Python version (Major.Minor.Patch) used:
     1. `build.py` will need its version check updating.
     2. `.pre-commit-config.yaml` will need the `default_language_version`
        section updated to the appropriate version.
-

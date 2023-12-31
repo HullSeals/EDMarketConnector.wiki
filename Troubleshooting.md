@@ -1,4 +1,5 @@
 # Reporting a Problem
+
 Please report a problem as a new GitHub [issue](https://github.com/EDCD/EDMarketConnector/issues/new?assignees=&labels=bug%2C+unconfirmed&template=bug_report.md&title=).
 **Do not decide you do not need to use the Bug Report template.  All of the
 information it asks for is vital in diagnosing any bugs.**
@@ -56,4 +57,3 @@ capture the output of `EDMarketConnector.py`, e.g. on Linux or macOS:
 
 You can make that `... | tee -a ...` if you're OK with this log file growing
 until you delete or truncate it yourself.
-

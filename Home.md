@@ -1,4 +1,5 @@
 # Elite: Dangerous Market Connector (EDMC)
+
 ## What is EDMC?
 
 ## Functionality
@@ -9,8 +10,6 @@
 
 ## Supported Platforms
 
-
 ## Contributing
 
 ## Usage
-
