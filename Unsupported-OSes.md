@@ -1,4 +1,4 @@
-# EDMC is not supported on macOS or unsupported versions of Microsoft Windows. 
+# EDMC is not supported on macOS or unsupported versions of Microsoft Windows.
 
 ## Windows
 

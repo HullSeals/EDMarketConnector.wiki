@@ -1,4 +1,5 @@
 # New User Guide
+
 Eventually this document aims to guide New Users through any caveats and
 common issues with getting the application set up the first time.
 
@@ -6,6 +7,7 @@ For now it's mostly going to document the various caveats and issues you
 might encounter.  See also [Troubleshooting](Troubleshooting.md).
 
 ## You need to be fully logged into the game (i.e. Open/Solo play)
+
 The very first thing you should so is ensure you have logged into the
 game fully, including having chosen Commander name and entered the game world (not the tutorial).
 
@@ -18,8 +20,8 @@ Until you have fully logged into the game, including having chosen a
 name for your Commander, you will not be able to access all of the
 settings for this application.  This notably includes:
 
- * EDSM "Commander Name" and "API Key".
- * Inara "API Key".
+- EDSM "Commander Name" and "API Key".
+- Inara "API Key".
 
 NB: Moving/Deleting all your Journal files will make this application
 think you've never logged in.  It uses the *latest* Journal file to
@@ -31,27 +33,29 @@ other expansion) and log all the way in (i.e. select 'Open Play',
 station, or on a planet/moon surface).
 
 ## The Frontier Authorization Flow
+
 Once this application knows your Commander name it will prompt you to
 authorize it to use the Frontier CAPI service by opening a web browser
 window/tab.  This will use your system's default web browser.
 
 There are two stages to Approving this Application on the Frontier site.
 
-1. Login on the site, using the correct email address and password for the 
+1. Login on the site, using the correct email address and password for the
    Cmdr name shown in the Application window.
-2. If prompted, press the 'Approve' button to add this Application to the
+1. If prompted, press the 'Approve' button to add this Application to the
    Approved list for your account.
 
 If you had previously Approved the Application on the Frontier auth site then
 after pressing the 'Login' button in step 1 this Application should
 show 'Authentication Successful', and you are finished.
 
-If you had not previously Approved this Application (or had removed it 
+If you had not previously Approved this Application (or had removed it
 from the Approved list) then after pressing 'Login' you will go to the second
 screen to Approve the Application.  After pressing the 'Approve' button
 the Application will show 'Authentication Successful', and you are finished.
 
 ## Some Frontier Authentication Quirks
+
 *There is a known bug where the browser tab/window for this might open
 twice.  Just ignore the first tab/window and use the second.*
 See [Issue #583](https://github.com/EDCD/EDMarketConnector/issues/583).
@@ -65,10 +69,11 @@ installed and active on your system and the contents of your
 the issue.
 
 ## After you have Authorized the Application
+
 Once the Application shows 'Authentication Successful' the web browser tab will
 not change further.  Just close it once you've confirmed it worked as below.
 
-Press the 'Update' button in the Application.  You should see this 
+Press the 'Update' button in the Application.  You should see this
 application's window update to show:
 
 1. Your Commander name.
@@ -77,6 +82,7 @@ application's window update to show:
 1. The name of the Station you're currently docked at, if applicable.
 
 ### Setting up EDSM
+
 If you wish to make use of [Elite Dangerous Star
 Map](https://www.edsm.net/) then first create an account there, then you
 can *now* (once Commander name is known) access the relevant settings on
@@ -87,9 +93,10 @@ text to open a browser tab/window on the EDSM page that tells you your
 API key.
 
 ### Setting up Inara
+
 **As of EDMarketConnector 5.6.0 and Update 14 of the game only the 'Live'
 galaxy is supported by Inara**.  Thus, if you are playing only in the 'Legacy'
-galaxy you should just disable the Inara plugin's "Send flight log and Cmdr 
+galaxy you should just disable the Inara plugin's "Send flight log and Cmdr
 status to Inara' option.
 
 If you wish to make use of [Inara.cz](https://inara.cz/) then first
@@ -110,7 +117,9 @@ API key.  Hit "Generate New Key" there if it's still blank.
 
 You might see an error in this applications status bar:
 
-	Error: Inara setCommanderReputationMajorFaction, No reputation value provided.
+```
+Error: Inara setCommanderReputationMajorFaction, No reputation value provided.
+```
 
 this is harmless and can be ignore.  It should go away once you start
 gaining reputation with the Empire and Federation in-game.

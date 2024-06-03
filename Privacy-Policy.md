@@ -40,8 +40,10 @@ collect the following information about you:
 
 but GitHub will be receiving this information instead.
 
----
+______________________________________________________________________
+
 ## Third-Party Sites
+
 At your choice this app transmits some of your Commander details to third-party services as follows:
 
 ### EDDN
@@ -53,7 +55,7 @@ of the application's settings:
 - Send system and scan data to the Elite Dangerous Data Network (on by default)
 
 then your Cmdr name and your in-game location are transmitted to the
-[Elite Dangerous Data Network](https://github.com/EDCD/EDDN/wiki) (“EDDN”). 
+[Elite Dangerous Data Network](https://github.com/EDCD/EDDN/wiki) (“EDDN”).
 Your Cmdr name is not visible to other users of the EDDN service.
 
 ### EDSM

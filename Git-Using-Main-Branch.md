@@ -14,12 +14,12 @@ should follow these steps to migrate:
 
 These steps are:
 
-1.    Go to the master branch
-1.    Rename master to main locally
-1.    Get the latest commits from the server
-1.    Remove the link to origin/master
-1.    Add a link to origin/main
-1.    Update the default branch to be origin/main
+1. Go to the master branch
+1. Rename master to main locally
+1. Get the latest commits from the server
+1. Remove the link to origin/master
+1. Add a link to origin/main
+1. Update the default branch to be origin/main
 
 See
 [Contributing.md](https://github.com/EDCD/EDMarketConnector/blob/main/Contributing.md)

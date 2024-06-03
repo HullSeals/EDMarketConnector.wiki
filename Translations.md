@@ -1,5 +1,4 @@
-Translations
-===
+# Translations
 
 The application supports translations for most of the text you will see in its UI.
 
@@ -9,9 +8,9 @@ interact here on GitHub then it's probably best to just sign into OneSkyApp usin
 
 See [Issue: Translations welcome](https://github.com/EDCD/EDMarketConnector/issues/24) for prior
 discussion about how translations are performed and handled.
-    
-Updating Translations
----
+
+## Updating Translations
+
 **We do not accept GitHub Pull Requests for any changes to translations.**  This would then require
 us to ensure no-one else had suggested different un-merged edits on OneSkyApp, reconcile the differences
 and then upload your new file.  It's much easier to just handle it all on OneSkyApp.
@@ -22,47 +21,48 @@ Some of the phrases might be in 'Finalized' state which means you won't be able 
 If you're certain there's an error in such a phrase then please [open an issue](https://github.com/EDCD/EDMarketConnector/issues/new/choose)
 to get access to correct it.
 
-Translating a New Language
----
+## Translating a New Language
+
 If you feel able to contribute a full translation for an additional language then please [open an issue](https://github.com/EDCD/EDMarketConnector/issues/new?assignees=&labels=Translations&template=new-translation-language.md&title=%5BTranslations%5D+New+language+-+)
 to request the language be added.
 
-Guidelines
----
+## Guidelines
+
 There are a number of things about the phrases on OneSkyApp that might seem confusing at first.
 
 1. The 'Language name' phrase should have 'English' changed to the word for the target language in
-  that language.  This should *not* be the word for 'English' in the target language.  e.g. for
-  the German translation this is "Deutsch" *not* "Englisch".
+   that language.  This should *not* be the word for 'English' in the target language.  e.g. for
+   the German translation this is "Deutsch" *not* "Englisch".
 
 1. Any text of the form `{THING}`, i.e. curly braces around a word, should be left as is in the
-  translation.  These words are *not* translated, but have the fixed text substituted in by the
-  application.
-  
-    As part of this `{CR}` becomes a newline, i.e. text continues on the next line.
+   translation.  These words are *not* translated, but have the fixed text substituted in by the
+   application.
 
-    An example of this is the phrase `About {APP}` which should have 'About' translated, but keep
-    the '{APP}' intact as it would be replaced with the text 'E:D Market Connector' to make the
-    entire phrase "About E:D Market Connector" in the original English.
+   As part of this `{CR}` becomes a newline, i.e. text continues on the next line.
+
+   An example of this is the phrase `About {APP}` which should have 'About' translated, but keep
+   the '{APP}' intact as it would be replaced with the text 'E:D Market Connector' to make the
+   entire phrase "About E:D Market Connector" in the original English.
 
 1. In addition to the previous point there's at least one instance of the string `%H:%M:%S` which
-  should be left as-is, not translated.  The comment on the relevant phrase calls this out, so
-  in general pay attention to those comments.
+   should be left as-is, not translated.  The comment on the relevant phrase calls this out, so
+   in general pay attention to those comments.
 
 1. Any phrase that matches an in-game name should be left as it shows in-game.  If the
-  game has a translation for your language then do use the in-game translation for this.
-  Examples include:
-    1. The name of any rank category, e.g. "Combat", "CQC", "Powerplay".
-    1. Combat Ranks, e.g. "Harmless".
-    1. Trade Ranks.
-    1. Exploration Ranks.
-    1. CQC Ranks.
-    1. Ranks with the Superpowers (Empire and Federation).
- 
-    If we're on the ball we'll have Finalized these phrases when we added the language.
+   game has a translation for your language then do use the in-game translation for this.
+   Examples include:
 
-Testing Changes
----
+   1. The name of any rank category, e.g. "Combat", "CQC", "Powerplay".
+   1. Combat Ranks, e.g. "Harmless".
+   1. Trade Ranks.
+   1. Exploration Ranks.
+   1. CQC Ranks.
+   1. Ranks with the Superpowers (Empire and Federation).
+
+   If we're on the ball we'll have Finalized these phrases when we added the language.
+
+## Testing Changes
+
 Whether it be for a new language, an additional phrase in an existing translation, or changing
 a translation the only way to test the changes is to obtain the corresponding `<lang>.strings` file
 and copy it into the `L10n\` folder in your install of EDMC.

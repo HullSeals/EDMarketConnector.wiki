@@ -11,7 +11,7 @@ We specify .manifest files in `build.py`.
 ## Editing or changing a manifest
 
 You can use the `mt.exe` from your Windows SDK
-e.g. "c:\Program Files (x86)\Windows Kits\10\bin\10.0.18362.0\x64\mt.exe"
+e.g. "c:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.18362.0\\x64\\mt.exe"
 to inspect or change an executable's manifest.
 
 To set a whole new manifest:

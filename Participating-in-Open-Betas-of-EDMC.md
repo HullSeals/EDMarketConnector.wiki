@@ -1,6 +1,6 @@
 # EDMarketConnector
 
-From time to time, EDMC may offer release candidates, beta tests, or other pre-release updates of EDMC. These are distributed to our users to help us put the final checks on various bug fixes and ensure that new features are working as intended. For EDMC, as of the testing of 5.11.0 we have formalized two update tracks that users can select. 
+From time to time, EDMC may offer release candidates, beta tests, or other pre-release updates of EDMC. These are distributed to our users to help us put the final checks on various bug fixes and ensure that new features are working as intended. For EDMC, as of the testing of 5.11.0 we have formalized two update tracks that users can select.
 
 ## The Stable Track
 
@@ -23,20 +23,20 @@ While participating in beta updates can be exciting and provide early access to 
 To switch between update tracks in EDMarketConnector, users can follow these steps:
 
 1. Open EDMarketConnector.
-2. Navigate to the settings menu.
-3. Select the "Configuration" tab.
-4. Under "Update Track", Select the "Beta" track.
-5. Save the changes by selecting "OK" to close the settings menu.
-6. EDMC should automatically check for updates.
+1. Navigate to the settings menu.
+1. Select the "Configuration" tab.
+1. Under "Update Track", Select the "Beta" track.
+1. Save the changes by selecting "OK" to close the settings menu.
+1. EDMC should automatically check for updates.
 
 ### Reverting from Beta to Stable Release
 
 If a user decides to revert from the beta update track to the stable release track, they can do so by following these steps:
 
 1. Open EDMarketConnector.
-2. Navigate to the settings menu.
-3. Select the "Configuration" tab.
-4. Under "Update Track", Select the "Stable" track.
-5. Save the changes by selecting "OK" to close the settings menu.
-6. A pop-up will ask if you want to open GitHub and download the latest "Stable" release. Select Yes.
-7. To complete the reversion, manually install the latest stable version of EDMarketConnector.
+1. Navigate to the settings menu.
+1. Select the "Configuration" tab.
+1. Under "Update Track", Select the "Stable" track.
+1. Save the changes by selecting "OK" to close the settings menu.
+1. A pop-up will ask if you want to open GitHub and download the latest "Stable" release. Select Yes.
+1. To complete the reversion, manually install the latest stable version of EDMarketConnector.

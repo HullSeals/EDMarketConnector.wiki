@@ -27,12 +27,12 @@ Each entry in `kills` must contain at least a `reason` field describing why the
 killswitch was added. EDMC will show this to the user
 (for internal killswitches, anyway).
 
-| Key (* = required) |       Type       | Description                                                                                   |
-| -----------------: | :--------------: | :-------------------------------------------------------------------------------------------- |
-|          `reason`* |      `str`       | The reason that this killswitch was added                                                     |
-|       `set_fields` | `Dict[str, Any]` | A map of key -> contents to update (or overwrite) existing data with                          |
-|    `redact_fields` |   `List[str]`    | A list of traversal paths to redact. This is the same as using set with a value of "REDACTED" |
-|    `delete_fields` |   `List[str]`    | A list of traversal paths in the matching event to be removed, if they exist.                 |
+| Key (\* = required) |       Type       | Description                                                                                   |
+| ------------------: | :--------------: | :-------------------------------------------------------------------------------------------- |
+|          `reason`\* |      `str`       | The reason that this killswitch was added                                                     |
+|        `set_fields` | `Dict[str, Any]` | A map of key -> contents to update (or overwrite) existing data with                          |
+|     `redact_fields` |   `List[str]`    | A list of traversal paths to redact. This is the same as using set with a value of "REDACTED" |
+|     `delete_fields` |   `List[str]`    | A list of traversal paths in the matching event to be removed, if they exist.                 |
 
 The order listed above is the precedence for actions. i.e. All set fields are
 set, then all redact fields are redacted then all delete fields are deleted.
@@ -119,11 +119,14 @@ JSON primitives and their python equivalents
 json compound types (`object -- {}` and `array -- []`) may be set.
 
 ### Testing
+
 You can supply a custom killswitches file for testing against
 EDMarketConnector:
+
 ```bash
 python EDMarketConnector.py --killswitches-file <filename>
 ```
+
 This will be relative to the CWD of the process.
 
 Alternatively, killswitch files can be independently tested using the script in
@@ -163,10 +166,10 @@ The current recognised (to EDMC and its internal plugins) killswitch strings are
 as follows:
 
 | Kill Switch                                  | Supported Plugins | Description                                                                               |
-| :------------------------------------------- |:-----------------:| :---------------------------------------------------------------------------------------- |
+| :------------------------------------------- | :---------------: | :---------------------------------------------------------------------------------------- |
 | `plugins.eddn.send`                          |       eddn        | Disables all use of the send method on EDDN (effectively disables EDDN updates)           |
 | `plugins.<plugin>.journal`                   | eddn, inara, edsm | Disables all journal processing for the plugin                                            |
-| `plugins.<plugin>.worker`                    |   edsm, *inara    | Disables the plugins worker thread (effectively disables updates) (does not close thread) |
+| `plugins.<plugin>.worker`                    |   edsm, \*inara   | Disables the plugins worker thread (effectively disables updates) (does not close thread) |
 | `plugins.<plugin>.worker.<eventname>`        |    edsm, inara    | Disables the plugin worker for the given eventname                                        |
 | `plugins.<plugin>.journal.event.<eventname>` | eddn, inara, edsm | Specific events to disable processing for.                                                |
 
@@ -213,7 +216,7 @@ it is not a full valid file, see below)
 This can be slotted into a full killswitch (using a modified version of the
 example at the top of this file)
 
-```json
+````json
 {
     "version": 2,
     "last_updated": "23 August 2021",
@@ -237,7 +240,7 @@ Kills matching version mask 1.0.0
                 The folowing changes are required for plugins.eddn.journal.event.FSDJump execution to continue
                 Deletes 1 fields:
                         - Factions.HomeSystem
-```
+````
 
 Telling us that we have not made any typos, and that our killswitch matches the
 expected version, and does the expected actions.
