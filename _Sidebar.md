@@ -1,4 +1,4 @@
-* [Acknowledgements-&-License](Acknowledgements-&-License)
+* [Acknowledgements & License](Acknowledgements-&-License)
 * [Automatic Builds](Automatic Builds)
 * [Code-Signing-and-EDMC](Code-Signing-and-EDMC)
 * [Git-Using-Main-Branch](Git-Using-Main-Branch)
