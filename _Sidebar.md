@@ -19,6 +19,13 @@ Contents
 * [Home](Home)
 * [Installation-&-Setup](Installation-&-Setup)
 * [Killswitches](Killswitches)
+* Licenses
+  * [WiXtoolset](WiXtoolset)
+  * [WinSparkle](WinSparkle)
+  * [Windows-SDK](Windows-SDK)
+  * [py2exe](py2exe)
+  * [python-packages](python-packages)
+  * [python](python)
 * [New-user-guide](New-user-guide)
 * [Participating-in-Open-Betas-of-EDMC](Participating-in-Open-Betas-of-EDMC)
 * [Plugins](Plugins)
@@ -30,3 +37,8 @@ Contents
 * [Troubleshooting](Troubleshooting)
 * [Unsupported-OSes](Unsupported-OSes)
 * [Windows-Manifest](Windows-Manifest)
+* [__init__](__init__)
+* Examples
+  * [__init__](__init__)
+  * [click_counter](click_counter)
+  * [plugintest](plugintest)
