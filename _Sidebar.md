@@ -12,20 +12,14 @@ Contents
 * [[Privacy Policy]]
 * [Acknowledgements & License](Acknowledgements-&-License)
 * [[Code Signing and EDMC]]
-* [[Participating in Open Betas of EDMC]]* [Acknowledgements-&-License](Acknowledgements-&-License)
-* [Automatic Builds](Automatic Builds)
+* [[Participating in Open Betas of EDMC]]
+* [Acknowledgements-&-License](Acknowledgements-&-License)
+* [[Automatic Builds]]
 * [Code-Signing-and-EDMC](Code-Signing-and-EDMC)
 * [Git-Using-Main-Branch](Git-Using-Main-Branch)
 * [Home](Home)
 * [Installation-&-Setup](Installation-&-Setup)
 * [Killswitches](Killswitches)
-* Licenses
-  * [WiXtoolset](WiXtoolset)
-  * [WinSparkle](WinSparkle)
-  * [Windows-SDK](Windows-SDK)
-  * [py2exe](py2exe)
-  * [python-packages](python-packages)
-  * [python](python)
 * [New-user-guide](New-user-guide)
 * [Participating-in-Open-Betas-of-EDMC](Participating-in-Open-Betas-of-EDMC)
 * [Plugins](Plugins)
@@ -37,6 +31,3 @@ Contents
 * [Troubleshooting](Troubleshooting)
 * [Unsupported-OSes](Unsupported-OSes)
 * [Windows-Manifest](Windows-Manifest)
-* Examples
-  * [click_counter](click_counter)
-  * [plugintest](plugintest)
