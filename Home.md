@@ -1,6 +1,4 @@
-# Elite: Dangerous Market Connector (EDMC)
-
-## What is EDMC?
+# Elite Dangerous Market Connector (EDMC)
 
 Elite Dangerous Market Connector ("EDMC") is a third-party application
 for use with [Frontier Developments](https://www.frontier.co.uk)'
@@ -13,81 +11,32 @@ To do this it utilises the Journal Files written by the game when played
 on a PC.  It also makes use of Frontier's Companion API ("Frontier's CAPI"),
 accessible once you've authorised this application.
 
-## Functionality
-
-EDMC is incredibly customizable and can serve a number of different functions.
-
-* Save station commodity market prices to files on your computer that you can load into trading tools such as Trade Dangerous.
-
-* Save a record of your ship loadout to files on your computer that you can load into outfitting tools such as EDSY or Coriolis.
-
-* Send station commodity market prices, other station data, system and faction information and body scan data to: EDDN, EDSM, Inara.
-
-* Send your Cmdr's details, ship details, cargo, materials and flight log to EDSM.
-
-* Send your Cmdr's details, ship details, cargo, materials, missions, community goal progress, and flight log to Inara.
-
-* Command-line tool `EDMC.exe` which can be used to save various data
- to files or send it over EDDN.  See `EDMC.exe -h` for options.
-
-* Export your current ship's build to either EDSY or Coriolis.
-
-* View the EDDB, EDSM, Spansh, or Inara page for a game star system.
-
-* View the EDDB, EDSM, Spansh or Inara page for a game station.
-
-There is also support for third-party [plugins](Installing-Plugins.md) which offer
-extra functionality.
-
-## Supported Websites and Tools
-
-* [Elite Dangerous Data Network](https://github.com/EDCD/EDDN/wiki)
- (“EDDN”) - relays any data sent to it out to its listeners (EDDB,
- Inara, EDSM and others).
-* [Elite Dangerous Star Map](https://www.edsm.net/) ("EDSM") - one of
- the sites that keeps data about all player-known systems in the game to
- facilitate such activities as exploration and trading.
-* [Inara.cz](https://inara.cz) ("Inara") - another of the general data sites.
-* [Spansh](https://spansh.co.uk) ("Spansh") - another system and station provider.
-* [Elite &amp; Dangerous Roguey](https://roguey.co.uk/elite-dangerous/)
- ("Roguey's") - a collection of tools to assist players with things like
- trading.
-* [E:D Shipyard](http://edsy.org) ("EDSY") - a website for examining
- ship builds and seeing the effects of changes to them.
-* [Coriolis.io](http://coriolis.io) ("Coriolis") - another ship builds
- tool.
-* [Trade Dangerous](https://github.com/eyeonus/Trade-Dangerous/wiki) -
- a set of powerful trading tools for Elite Dangerous.
-
-These are just a few of the third-party tools that have built up around
-the game.
-The [Elite Dangerous Community Developers](https://edcd.github.io/)
-("EDCD") website lists some more, and we're sure there are others.
-
-s## Supported Game Versions
-
+## Supported Game Versions
 In the game's [Odyssey Update 14 the game galaxy was split in two](https://www.elitedangerous.com/news/elite-dangerous-update-14-and-beyond-live-and-legacy-modes):
 
-* 'Legacy' for consoles and anyone playing using the 3.8 Horizons client.
-* 'Live' for anyone playing using the 4.0 client (Horizons or Odyssey).
+- 'Legacy' for consoles and anyone playing using the 3.8 Horizons client.
+- 'Live' for anyone playing using the 4.0 client (Horizons or Odyssey).
 
-Elite Dangerous Market Connector *does* support both, but starting with version 5.6.0, focus is on supporting the 'LIVE' galaxy environment.
+Elite Dangerous Market Connector *does* support both, but starting with version
+5.6.0 the focus will be on supporting 'Live' galaxy players.  A lack of 
+testing against the 'Legacy' galaxy might lead to bugs only triggered by 
+such play.  Bug reports for such are still welcome, but will have a lower
+priority than anything that (also) affects 'Live'.
 
-A lack of testing against the 'Legacy' galaxy might lead to bugs only triggered by such play.  Bug reports for such are still welcome, but will have a lower priority than anything that (also) affects 'Live'.
-
-This application sends the `gameversion` as stated by the game client in all EDDN messages, and also in each batch of messages to EDSM's API.  The sites
+This application sends the `gameversion` as stated by the game client in all
+EDDN messages, and also in each batch of messages to EDSM's API.  The sites
 the other end choose to accept or drop any such data.
 
 In addition to this the major third-party websites and tools are mostly
 choosing to only support the 'Live' galaxy.  In particular:
 
-* Those listening to the EDDN data stream will tend to only pay attention to
+- Those listening to the EDDN data stream will tend to only pay attention to 
   'Live' galaxy data.  So don't be surprised if, e.g. a station's market,
-  does not update if you are playing 'Legacy'.  Also, the data on such
+  does not update if you are playing 'Legacy'.  Also, the data on such 
   third-party sites may will not match that seen in 'Legacy'.
-* Inara [has chosen](https://inara.cz/elite/board-thread/7049/463292/#463292)
+- Inara [has chosen](https://inara.cz/elite/board-thread/7049/463292/#463292)
   to only support 'Live' data on its API.  Thus you can no longer track any
-  'Legacy' commander using it.  The Inara plugin code in Elite Dangerous
+  'Legacy' commander using it.  The Inara plugin code in Elite Dangerous 
   Market Connector will not even attempt to track 'Legacy' data, never mind
   send it to Inara.
 
@@ -97,64 +46,125 @@ choosing to only support the 'Live' galaxy.  In particular:
 
 ## Supported Platforms
 
-The primary platform this tool is developed for is Microsoft Windows, with compatibility with any supported version of Windows (10 and 11, at time of writing). The applicaiton will probably function on Windows 8 and 8.1, but no testing is done on these platforms. As 7, 8, and 8.1 are no longer supported by Microsoft, [we do not support them either](Unsupported-Operating-Systems.md).
+The primary platform for this application is Windows 10 (any version
+currently supported by Microsoft).  It will probably also function on
+Windows 11, but no testing is performed.  As Windows 7, 8, and 8.1 are no 
+longer supported by Microsoft
+[we do not support them either](https://github.com/EDCD/EDMarketConnector/wiki/Unsupported-OSes).
 
-In general **we only support this application on OS installs, and
+In general **we only support this application on OS installs, and 
 configurations, that are *still* supported by their vendor**.
 
 Versions from 5.0.0 onwards do **not support Windows 7**.  See
 [Release 5.0.0 notes](https://github.com/EDCD/EDMarketConnector/releases/tag/Release%2F5.0.0).
 There have been some code changes that require at least Python 3.10.
-macOS, Linux, and possibly other platforms able to run a Python 3 program, are supported by
-[running from source](Running-from-source.md).
-You can also run from source on Windows, but it will generally be easier to
+
+macOS, Linux, and possibly other platforms able to run a Python 3
+program, are supported by
+[running from source](https://github.com/EDCD/EDMarketConnector/wiki/Running-from-source).
+You can also run from source on Windows, but it will generally be easier to 
 use our [provided installers](https://github.com/EDCD/EDMarketConnector/releases/latest)
 instead.
 Once you have the application installed follow instructions on
 [Installation & Setup](Installation-&-Setup.md) for your platform.
 
-For Linux users, a community supported [Flatpak](https://flathub.org/apps/io.edcd.EDMarketConnector) package is maintained. While this is not officially ran by the project developers, we do collaborate with them on fixing bugs and providing updates.
-
 We will generally track the latest stable release of
-[CPython](https://www.python.org/) ('Core Python'), but will only start
-using a new Major or Minor version in our next Major or Minor release.  We
+[CPython](https://www.python.org/) ('Core Python'), but will only start 
+using a new Major or Minor version in our next Major or Minor release.  We 
 will probably also avoid ".0" releases of a new Major or Minor version.  
-This is also contingent on [py2exe](https://github.com/py2exe/py2exe/)
-supporting any new version, as we rely on that for creating the Windows
+This is also contingent on [py2exe](https://github.com/py2exe/py2exe/) 
+supporting any new version, as we rely on that for creating the Windows 
 packages.
 
-Whilst the program might work when run from source with a previous version
-of CPython, or any alternative Python runtime, we make no guarantee of this
+Whilst the program might work when run from source with a previous version 
+of CPython, or any alternative Python runtime, we make no guarantee of this 
 and do not support it.
 
 You can run the application on the same PC on which you're running
-Elite Dangerous or on another PC connected via a network share of the
+Elite Dangerous or on another PC connected via a network share of the 
 Game Journal files.
 
-Consoles (i.e. PS4 and Xbox) are not supported.
+Consoles, i.e. PS4 and Xbox, are not supported.
+
+## Supported websites and tools
+
+ * [Elite Dangerous Data Network](https://github.com/EDCD/EDDN/wiki)
+ (“EDDN”) - relays any data sent to it out to its listeners (EDDB,
+ Inara, EDSM and others).
+ * [Elite Dangerous Star Map](https://www.edsm.net/) ("EDSM") - one of
+ the sites that keeps data about all player-known systems in the game to
+ facilitate such activities as exploration and trading.
+ * [Elite: Dangerous Database](https://eddb.io/) (“eddb”) - another of
+ the general data sites.
+ * [Inara.cz](https://inara.cz) ("Inara") - another of the general data
+ sites.
+ * [Elite &amp; Dangerous Roguey](https://roguey.co.uk/elite-dangerous/)
+ ("Roguey's") - a collection of tools to assist players with things like
+ trading.
+ * [E:D Shipyard](http://edsy.org) ("EDSY") - a website for examining
+ ship builds and seeing the effects of changes to them.
+ * [Coriolis.io](http://coriolis.io) ("Coriolis") - another ship builds
+ tool.
+ * [Trade Dangerous](https://github.com/eyeonus/Trade-Dangerous/wiki) -
+ a set of powerful trading tools for Elite Dangerous.
+
+These are just a few of the third-party tools that have built up around
+the game.
+The [Elite Dangerous Community Developers](https://edcd.github.io/)
+("EDCD") website lists some more, and we're sure there are others.
 
 ## Contributing
-
 If you think you have a good idea for extending or improving EDMC then please read [Contributing.md](https://github.com/EDCD/EDMarketConnector/blob/main/Contributing.md).
 
-## Usage
+## Functionality
+
+ * Optionally saves station commodity market prices to files on your
+ computer that you can load into trading tools such as Trade Dangerous.
+
+ * Optionally saves a record of your ship loadout to files on your
+ computer that you can load into outfitting tools such as EDSY or Coriolis.
+
+ * Optionally sends station commodity market prices, other station data,
+ system and faction information and body scan data to: EDDN, EDSM, Inara.
+
+ * Optionally sends your Cmdr's details, ship details, cargo, materials
+ and flight log to EDSM.
+
+ * Optionally sends your Cmdr's details, ship details, cargo, materials,
+ missions, community goal progress, and flight log to Inara.
+
+ * Command-line tool `EDMC.exe` which can be used to save various data
+ to files or send it over EDDN.  See `EDMC.exe -h` for options.
+
+ * Export your current ship's build to either EDSY or Coriolis.
+
+ * View the EDDB, EDSM or Inara page for a game star system.
+
+ * View the EDDB, EDSM or Inara page for a game station.
+
+There is also support for third-party [plugins](Plugins) which offer
+extra functionality.
+
+---
+# Usage
 
 Start the application before entering the game to ensure that you don't miss any
 data.
 
-### Caveat on starting EDMC first
+
+## Caveat on starting EDMC first
 
 However, *if your most recent game session didn't include you logging
 all the way into the game* then:
 
-* No 'Cmdr' name will be displayed - the application doesn't yet
+ * No 'Cmdr' name will be displayed - the application doesn't yet
  know this.  EDMC has multi-account/commander support, and doesn't
  assume it should use the last Commander.
-* No 'Ship' name will be displayed.
-* 'Suit' may be shown as `<Unknown>`.
-* No 'System' name will be displayed.
-* No 'Station' name will displayed.
-* You might not be able to click the 'Update' button.
+ * No 'Ship' name will be displayed.
+ * 'Suit' may be shown as `<Unknown>`.   
+ * No 'System' name will be displayed.
+ * No 'Station' name will displayed.
+ * You might not be able to click the 'Update' button.
 
 This can also be caused by a corrupt or incomplete most recent Journal
 file.
@@ -169,7 +179,7 @@ filled in.
 
 The user-interface is deliberately minimal - your choice of data is
 automatically downloaded, transmitted and/or saved when you start Elite
-Dangerous, land at a station, jump to a system or scan a body.
+Dangerous, land at a station, jump to a system or scan a body. 
 
 ![labelled UI image](https://github.com/EDCD/EDMarketConnector/raw/main/img/UI-annotated.png)
 
@@ -185,8 +195,7 @@ Dangerous, land at a station, jump to a system or scan a body.
 
 We'll refer to the labels on this image below.
 
-### Menus
-
+## Menus
 The application has three menus, labelled `1` in the image above.
 
   1. `File`
@@ -195,21 +204,20 @@ The application has three menus, labelled `1` in the image above.
          to a file in the folder configured in the `Output` tab of `Settings`.
      1. `Settings` - opens the Settings/Preferences/configuration dialogue.
   1. `Edit`
-     1. `Copy` - copies the current system name, and station name if
+     1. `Copy` - copies the current system name, and station name if 
         applicable, to the clipboard, separated by a comma, e.g. `LFT 1748,
         Chomsky Enterprise`.
   1. `Help`
      1. `Documentation` - opens this page in a browser.
      1. `Privacy Policy` - opens our privacy policy statement in a browser.
      1. `Release Notes` - opens our [GitHub Releases](https://github.com/EDCD/EDMarketConnector/releases) page.
-     1. `Check for Updates...` - performs a manual check for application
+     1. `Check for Updates...` - performs a manual check for application 
         updates on Windows.  Only stable, full releases will be considered.
-     1. `About E:D Market Connector` - Display application name, version,
+     1. `About E:D Market Connector` - Display application name, version, 
         version-specific release notes link, and copyright information.
-
-### Commander Name
-
-This is the part of the UI with the label "Cmdr:".  The text is the element
+        
+## Commander Name
+This is the part of the UI with the label "Cmdr:".  The text is the element 
 labelled `2` in the image above.
 
 If you aren't in a Private Group, nor taking part in Multi-Crew, then
@@ -227,9 +235,8 @@ ship then this will be of the form: `<Commander Name> / <Name of Commander whose
 You can differentiate this from the Private Group case by checking if you
 have a 'Ship:' or 'Role:' label, see below.
 
-### Ship Name
-
-The text next to the label 'Ship:', labelled 3` in the image above, will
+## Ship Name
+The text next to the label 'Ship:', labelled 3` in the image above, will 
 contain either the model of your ship, or if you have set a ship name in the
 game 'Livery' interface it will show that instead.
 
@@ -237,7 +244,7 @@ Unless this text is greyed out (indicating we don't yet have loadout
 information for the ship) you can click on the ship name to view its
 loadout on your chosen 'Shipyard' provider in your web browser.
 
-* Change which provider you use on 'File' &gt; 'Settings' &gt;
+ * Change which provider you use on 'File' &gt; 'Settings' &gt;
  'Configuration' (tab) &gt; 'Preferred websites' &gt; 'Shipyard'.
 
 If you are in Multi-Crew on another Commander's ship then
@@ -245,65 +252,63 @@ the label will change to 'Role:' and the text will be the role you're
 currently fulfilling on the ship.  You **cannot** click the text to
 access the build of the ship you're Multi-Crewing in.
 
-### Suit Name (Odyssey)
-
-If you are playing Elite Dangerous Odyssey and the application has read
-data about your current suit and loadout then an additional line (`4` and
+## Suit Name (Odyssey)
+If you are playing Elite Dangerous Odyssey and the application has read 
+data about your current suit and loadout then an additional line (`4` and 
 `5` in the image above) will appear on the UI.
 
 If you're not playing Odyssey then this line will not appear in the UI.
 
-The text labelled `4` is the name of the type of suit you're wearing.  The
-text labelled `5`, in parantheses, is the name of the currently equipped
+The text labelled `4` is the name of the type of suit you're wearing.  The 
+text labelled `5`, in parantheses, is the name of the currently equipped 
 suit loadout.
 
-### System name
-
-The name of the star system you're currently in appears as per label `6` on
+## System name
+The name of the star system you're currently in appears as per label `6` on 
 the image above.
 
 Click on the system name to view its entry on your chosen 'System'
 provider in your web browser.
 
-* Change which provider you use on 'File' &gt; 'Settings' &gt;
+ * Change which provider you use on 'File' &gt; 'Settings' &gt;
  'Configuration' (tab) &gt; 'Preferred websites' &gt; 'System'.
-* If your selected provider doesn't yet have data for the system in
+ * If your selected provider doesn't yet have data for the system in
  question then mouse-over will show a 'stop sign' icon.
-* Whether you use EDSM as the provider or not you might see an extra
+ * Whether you use EDSM as the provider or not you might see an extra
  image at the end of the System name:
-  1. &lt;Green Circle&gt; - This system is known to EDSM,
-    including co-ordinates.
-  1. &lt;Red Circle&gt; - This system is *not* known to EDSM.
-  1. &lt;Yellow Star&gt; - You were the first to report this
-    system to EDSM.
-  1. &lt;?&gt; - An error occurred checking the status of the
-    system on EDSM.
+ 	1. &lt;Green Circle&gt; - This system is known to EDSM,
+	   including co-ordinates.
+	1. &lt;Red Circle&gt; - This system is *not* known to EDSM.
+	1. &lt;Yellow Star&gt; - You were the first to report this
+	   system to EDSM.
+	1. &lt;?&gt; - An error occurred checking the status of the
+	   system on EDSM.
 
-### Station name
-
+## Station name
 The text labelled `7` on the image above will be one of:
 
   1. the name of the station you're docked in if you are docked.
-  1. A 'multiply' symbol `×` if you are in a system that is known to have
+  1. A 'multiply' symbol `×` if you are in a system that is known to have 
      at least one station/landable port, but aren't docked at any.
-  1. Blank/empty if in a system not known to have any stations or landable
+  1. Blank/empty if in a system not known to have any stations or landable 
      ports.
+
 
 Click on the station name to view its entry on your chosen 'Station'
 provider in your web browser.
 
-* Change which provider you use on 'File' &gt; 'Settings' &gt;
+ * Change which provider you use on 'File' &gt; 'Settings' &gt;
  'Configuration' (tab) &gt; 'Preferred websites' &gt; 'Station'.
-* This works whilst docked, or after requesting docking permission.
+ * This works whilst docked, or after requesting docking permission.
   You might see an `×` character as the name sometimes when not docked.
-  This means the application has determined that you are in a populated
+  This means the application has determined that you are in a populated 
   system and clicking this `×` will open the *system* page so you can
   see a listing of stations in the current system.
-* Similarly to the 'System' name, this might not be clickable if your
+ * Similarly to the 'System' name, this might not be clickable if your
  chosen 'Station' provider doesn't have data for the station in question.
  You'll see the 'stop sign' icon on mouseover if this is the case.
 
-### Update button
+## Update button
 
 This button, labelled `8` on the image above, will not be available until
 [Frontier Authentication](Troubleshooting#problems-with-frontier-authentication)
@@ -325,19 +330,19 @@ Plugins might have their own internal cooldowns or queues which
 cause pressing this button to not necessarily send/update data,
 immediately or at all.
 
-### Bottom status line
+## Bottom status line
 
 The bottom-most line of EDMC, labelled `9` on the image above, is used
-for short messages conveying status information and/or errors.  In the
-image it is showing the local time of the last data update used to send
+for short messages conveying status information and/or errors.  In the 
+image it is showing the local time of the last data update used to send 
 information to EDDN etc.
 
-### If you encounter problems
+## If you encounter problems
 
 Please see [Troubleshooting](https://github.com/EDCD/EDMarketConnector/wiki/Troubleshooting), including the location of
 the [Log Files](https://github.com/EDCD/EDMarketConnector/wiki/Troubleshooting#debug-log-files).
 
----
+--- 
 Windows UI, running ED Odyssey, Dark Theme
 
 ![Windows Odyssey Dark Theme](https://github.com/EDCD/EDMarketConnector/raw/main/img/UI-Athanasius-101-odyssey-docked-onfoot-cooled-down-l.png)
@@ -350,8 +355,8 @@ UI examples pre-Odyssey
 
 ![Windows screenshot](https://github.com/EDCD/EDMarketConnector/raw/main/img/win_transparent.png)
 
+---
 # Miscellaneous
-
 To get started with the application see
 [Installation & Setup](Installation-&-Setup)
 and [New user guide](New-user-guide).
