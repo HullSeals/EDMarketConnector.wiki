@@ -5,7 +5,11 @@ This app uses the “Companion” web API that Frontier originally supplied for 
 ## Acknowledgements
 
 - Thanks to [Marginal](https://github.com/Marginal), the original developer, for all his hard work over the years.
-- “Elite: Dangerous” is © 1984 - 2019 Frontier Developments plc.
+- Elite © 1984 David Braben & Ian Bell. 
+- Frontier © 1993 David Braben, Frontier: First Encounters © 1995 David Braben
+- Elite Dangerous © 1984 - 2023 Frontier Developments Plc. All rights reserved. 
+- 'Elite', and 'Frontier' are registered trademarks of Frontier Developments plc. 
+- Elite Dangerous: Odyssey and Elite Dangerous: Horizons are trademarks of Frontier Developments plc.
 - Thanks to Cmdr Zhixian Wu for the Chinese (Simplified) translation.
 - Thanks to Cmdrs CatfoodCZ, Mike Stix & DaraCZ for the Czech translation.
 - Thanks to Cmdr CoolBreeze for the Dutch translation.

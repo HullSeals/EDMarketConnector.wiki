@@ -23,6 +23,3 @@
 * [Troubleshooting](Troubleshooting)
 * [Unsupported-OSes](Unsupported-OSes)
 * [Windows-Manifest](Windows-Manifest)
-* Examples
-  * [click_counter](click_counter)
-  * [plugintest](plugintest)
